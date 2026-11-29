@@ -252,23 +252,41 @@
   }
 
   /* ---------- carregar ---------- */
-  async function load(force) {
+  let loading = false;
+
+  async function load(force, silent = false) {
+    if (loading) return;
+
     if (!force) {
       const c = readCache(true);
       if (c) return render(c);
     }
-    setBusy(dlBox, true); setBusy(history, true);
-    if (force) {
-      dlBox.replaceChildren(el("p", "skel__t", "BUSCANDO A VERSÃO MAIS RECENTE…"));
-      history.replaceChildren(el("p", "msg msg--soft", "Carregando versões…"));
+
+    const previous = readCache(false);
+    loading = true;
+
+    if (!silent) {
+      setBusy(dlBox, true);
+      setBusy(history, true);
+      if (force) {
+        dlBox.replaceChildren(el("p", "skel__t", "BUSCANDO A VERSÃO MAIS RECENTE…"));
+        history.replaceChildren(el("p", "msg msg--soft", "Carregando versões…"));
+      }
     }
+
     try {
       const list = await fetchReleases();
       writeCache(list);
-      render(list);
+      if (!silent || JSON.stringify(list) !== JSON.stringify(previous)) render(list);
     } catch (err) {
-      const stale = readCache(false);   // se a rede falhar, mostra a última lista conhecida
-      if (stale) render(stale); else renderError(err);
+      const stale = readCache(false);
+      if (stale) {
+        if (!silent) render(stale);
+      } else {
+        renderError(err);
+      }
+    } finally {
+      loading = false;
     }
   }
 
@@ -294,4 +312,14 @@
   $("#shareBtn").addEventListener("click", share);
 
   load(false);
+
+  // Consulta novas versões a cada 2 minutos, em segundo plano.
+  setInterval(() => {
+    if (document.visibilityState === "visible") load(true, true);
+  }, 2 * 60 * 1000);
+
+  // Atualiza assim que a pessoa volta para a página.
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") load(true, true);
+  });
 })();
