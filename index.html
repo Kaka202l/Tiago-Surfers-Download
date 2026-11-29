@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tiago Surfers — Baixe o jogo para Android</title>
+<meta name="description" content="Site oficial de distribuição do Tiago Surfers: corrida infinita nos trilhos com personagens em voxel, calabresas, buffs, ranking online e PVP. Baixe o APK mais recente para Android.">
+<meta name="theme-color" content="#0e0820">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tiago Surfers — Baixe o jogo para Android">
+<meta property="og:description" content="Corra nos trilhos, colete calabresas, desbloqueie 16 Tiagos e dispute o ranking. Baixe o APK mais recente.">
+<meta property="og:image" content="https://kaka202l.github.io/Tiago-Surfers-Download/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Bangers&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="haz haz--thin" aria-hidden="true"></div>
+  <div class="top__in wrap">
+    <a class="brand" href="#topo" aria-label="Tiago Surfers — início">
+      <img src="assets/icon-192.png" alt="" width="40" height="40">
+      <span class="brand__t">TIAGO <em>SURFERS</em></span>
+    </a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#sobre">O jogo</a>
+      <a href="#personagens">Tiagos</a>
+      <a href="#instalar">Instalar</a>
+      <a href="#versoes">Versões</a>
+    </nav>
+    <a class="top__dl" href="#baixar">BAIXAR</a>
+  </div>
+</header>
+
+<main id="topo">
+
+<!-- ===== HERO ===== -->
+<section class="hero" aria-labelledby="titulo">
+  <div class="hero__sky" aria-hidden="true"></div>
+  <div class="hero__stars" aria-hidden="true"></div>
+  <img class="hero__scene" src="assets/scene-night.webp" alt="" width="1080" height="770" fetchpriority="high" decoding="async">
+  <div class="hero__fade" aria-hidden="true"></div>
+  <span class="spark s1" aria-hidden="true"></span><span class="spark s2" aria-hidden="true"></span><span class="spark s3" aria-hidden="true"></span><span class="spark s4" aria-hidden="true"></span>
+  <img class="cal c1" src="assets/calabresa.svg" alt="" aria-hidden="true" width="40" height="40">
+  <img class="cal c2" src="assets/calabresa.svg" alt="" aria-hidden="true" width="40" height="40">
+  <img class="cal c3" src="assets/calabresa.svg" alt="" aria-hidden="true" width="40" height="40">
+
+  <div class="wrap hero__in">
+    <h1 class="logo" id="titulo" aria-label="Tiago Surfers">
+      <span class="logo__a" aria-hidden="true"><i>T</i><i>I</i><i>A</i><i>G</i><i>O</i></span>
+      <span class="logo__b" aria-hidden="true"><span class="logo__bt">SURFERS</span></span>
+    </h1>
+    <p class="lead">Corrida infinita nos trilhos. Desvie dos trens, colete calabresas, escolha seus buffs e desbloqueie <strong>16 Tiagos</strong>.</p>
+
+    <div class="stage">
+      <figure class="hero__char hero__char--andre"><img src="assets/andre.png" alt="Andre, o amigo de óculos do Tiago" width="192" height="443" decoding="async"><span class="ring" aria-hidden="true"></span></figure>
+
+      <!-- cartão de download -->
+      <div class="dl pn pn--teal" id="baixar">
+        <div class="pn__o"><div class="pn__i">
+          <div class="sec"><span class="sec__t">DOWNLOAD</span></div>
+          <div id="dlBox" class="dl__box" aria-live="polite" aria-busy="true">
+            <div class="skel" role="status">
+              <div class="skel__l"></div><div class="skel__l skel__l--s"></div><div class="skel__b"></div>
+              <p class="skel__t">BUSCANDO A VERSÃO MAIS RECENTE…</p>
+            </div>
+          </div>
+          <noscript><p class="msg">Ative o JavaScript para ver a versão mais recente ou acesse a <a href="https://github.com/Kaka202l/Tiago-Surfers-Download/releases">página de Releases</a>.</p></noscript>
+          <div class="dl__row">
+            <button type="button" class="chip" id="shareBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a3 3 0 1 0-2.8-4M6 15a3 3 0 1 0 0 .01M18 21a3 3 0 1 0 0-.01M8.6 13.5l6.8 4M15.4 6.5l-6.8 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>COMPARTILHAR</button>
+            <a class="chip" href="#instalar">COMO INSTALAR</a>
+          </div>
+        </div></div>
+      </div>
+
+      <figure class="hero__char hero__char--tiago"><img src="assets/tiago.png" alt="Tiago, o personagem principal" width="249" height="435" decoding="async"><span class="ring" aria-hidden="true"></span></figure>
+    </div>
+  </div>
+  <div class="haz haz--base" aria-hidden="true"></div>
+</section>
+
+<!-- ===== SOBRE ===== -->
+<section class="blk" id="sobre" aria-labelledby="h-sobre">
+  <div class="wrap">
+    <h2 class="h2" id="h-sobre"><span>O JOGO</span></h2>
+    <div class="grid4">
+      <article class="pn pn--orange"><div class="pn__o"><div class="pn__i feat">
+        <span class="badge badge--orange" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20 9 4M21 20 15 4M12 20V4M5 14h14M7 9h10" fill="none" stroke="#2a0f3a" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+        <h3>CORRA NOS TRILHOS</h3>
+        <p>Três pistas, trens vindo de frente, barreiras e rampas. Deslize, pule, use o skate e não deixe o Andre te alcançar.</p>
+      </div></div></article>
+      <article class="pn pn--teal"><div class="pn__o"><div class="pn__i feat">
+        <span class="badge badge--teal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 5 13h6l-1 9 8-12h-6z" fill="#2a0f3a"/></svg></span>
+        <h3>POWER-UPS E BUFFS</h3>
+        <p>Ímã, super pulo e skate pelo caminho. A cada fase você escolhe um buff, e cada Tiago traz um bônus (e às vezes uma penalidade).</p>
+      </div></div></article>
+      <article class="pn pn--purple"><div class="pn__o"><div class="pn__i feat">
+        <span class="badge badge--purple" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#2a0f3a" stroke-width="2.4"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="#2a0f3a" stroke-width="2"/></svg></span>
+        <h3>ONLINE E PVP</h3>
+        <p>Entre numa sala com um código, compare recordes com os amigos (até 20 por sala) e desafie alguém para uma partida PVP.</p>
+      </div></div></article>
+      <article class="pn pn--amber"><div class="pn__o"><div class="pn__i feat">
+        <span class="badge badge--amber" aria-hidden="true"><img src="assets/calabresa.svg" alt="" width="22" height="22"></span>
+        <h3>COLECIONE TUDO</h3>
+        <p>Junte calabresas, compre skins, monte o seu próprio “Meu Tiago” e conquiste broches. Modos Normal, No Coin e Treinamento.</p>
+      </div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PERSONAGENS ===== -->
+<section class="blk blk--alt" id="personagens" aria-labelledby="h-pers">
+  <div class="wrap">
+    <h2 class="h2" id="h-pers"><span>OS TIAGOS</span></h2>
+    <p class="sub">16 skins com visual e habilidades próprias, organizadas por raridade.</p>
+    <ul class="skins">
+        <li class="sk sk--comum"><img src="assets/skins/sk0.png" alt="Tiago Clássico" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">COMUM</span><span class="sk__t">TIAGO</span><strong class="sk__n">Clássico</strong></li>
+        <li class="sk sk--comum"><img src="assets/skins/sk2.png" alt="Tiago Pizzaiolo" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">COMUM</span><span class="sk__t">TIAGO</span><strong class="sk__n">Pizzaiolo</strong></li>
+        <li class="sk sk--comum"><img src="assets/skins/sk3.png" alt="Tiago Super" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">COMUM</span><span class="sk__t">TIAGO</span><strong class="sk__n">Super</strong></li>
+        <li class="sk sk--comum"><img src="assets/skins/sk4.png" alt="Tiago Rei" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">COMUM</span><span class="sk__t">TIAGO</span><strong class="sk__n">Rei</strong></li>
+        <li class="sk sk--comum"><img src="assets/skins/sk12.png" alt="Tiago Motoboy" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">COMUM</span><span class="sk__t">TIAGO</span><strong class="sk__n">Motoboy</strong></li>
+        <li class="sk sk--raro"><img src="assets/skins/sk1.png" alt="Tiago Ninja" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">RARO</span><span class="sk__t">TIAGO</span><strong class="sk__n">Ninja</strong></li>
+        <li class="sk sk--raro"><img src="assets/skins/sk5.png" alt="Tiago Astronauta" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">RARO</span><span class="sk__t">TIAGO</span><strong class="sk__n">Astronauta</strong></li>
+        <li class="sk sk--raro"><img src="assets/skins/sk6.png" alt="Tiago Neon" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">RARO</span><span class="sk__t">TIAGO</span><strong class="sk__n">Neon</strong></li>
+        <li class="sk sk--raro"><img src="assets/skins/sk9.png" alt="Tiago T-Rex" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">RARO</span><span class="sk__t">TIAGO</span><strong class="sk__n">T-Rex</strong></li>
+        <li class="sk sk--lendario"><img src="assets/skins/sk7.png" alt="Tiago Dourado" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">LENDÁRIO</span><span class="sk__t">TIAGO</span><strong class="sk__n">Dourado</strong></li>
+        <li class="sk sk--lendario"><img src="assets/skins/sk8.png" alt="Tiago Chapado" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">LENDÁRIO</span><span class="sk__t">TIAGO</span><strong class="sk__n">Chapado</strong></li>
+        <li class="sk sk--lendario"><img src="assets/skins/sk13.png" alt="Tiago Vampiro" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">LENDÁRIO</span><span class="sk__t">TIAGO</span><strong class="sk__n">Vampiro</strong></li>
+        <li class="sk sk--lendario"><img src="assets/skins/sk15.png" alt="Tiago Estressado" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">LENDÁRIO</span><span class="sk__t">TIAGO</span><strong class="sk__n">Estressado</strong></li>
+        <li class="sk sk--pika"><img src="assets/skins/sk10.png" alt="Tiago Buffado" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">PIKA</span><span class="sk__t">TIAGO</span><strong class="sk__n">Buffado</strong></li>
+        <li class="sk sk--pika"><img src="assets/skins/sk11.png" alt="Tiago Magro" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">PIKA</span><span class="sk__t">TIAGO</span><strong class="sk__n">Magro</strong></li>
+        <li class="sk sk--pika"><img src="assets/skins/sk14.png" alt="Tiago Monge" width="110" height="207" loading="lazy" decoding="async"><span class="sk__r">PIKA</span><span class="sk__t">TIAGO</span><strong class="sk__n">Monge</strong></li>
+    </ul>
+    <ul class="legend" aria-label="Raridades">
+      <li class="lg lg--comum">COMUM</li><li class="lg lg--raro">RARO</li><li class="lg lg--lendario">LENDÁRIO</li><li class="lg lg--pika">PIKA</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== INSTALAR ===== -->
+<section class="blk" id="instalar" aria-labelledby="h-inst">
+  <div class="wrap">
+    <h2 class="h2" id="h-inst"><span>COMO INSTALAR</span></h2>
+    <ol class="steps">
+      <li class="pn pn--orange"><div class="pn__o"><div class="pn__i step"><span class="num">1</span><div><h3>BAIXE O APK</h3><p>Toque em <strong>BAIXAR APK</strong> no topo da página, no seu celular Android.</p></div></div></div></li>
+      <li class="pn pn--purple"><div class="pn__o"><div class="pn__i step"><span class="num">2</span><div><h3>PERMITA A INSTALAÇÃO</h3><p>Abra o arquivo baixado. Se o Android pedir, ative <strong>“Permitir desta fonte”</strong> para o navegador ou gerenciador de arquivos.</p></div></div></div></li>
+      <li class="pn pn--teal"><div class="pn__o"><div class="pn__i step"><span class="num">3</span><div><h3>INSTALE E JOGUE</h3><p>Toque em <strong>Instalar</strong> e depois em <strong>Abrir</strong>. Se aparecer um aviso do Play Protect, escolha “Instalar mesmo assim”.</p></div></div></div></li>
+    </ol>
+    <p class="note">O jogo é distribuído fora da Play Store, por isso o Android mostra esses avisos. Para atualizar, baixe a versão nova e instale por cima: seu progresso fica salvo no aparelho. Se quiser garantir, exporte o save em <em>Opções</em> antes.</p>
+  </div>
+</section>
+
+<!-- ===== VERSÕES ===== -->
+<section class="blk blk--alt" id="versoes" aria-labelledby="h-ver">
+  <div class="wrap wrap--n">
+    <h2 class="h2" id="h-ver"><span>HISTÓRICO DE VERSÕES</span></h2>
+    <div id="history" class="history" aria-live="polite" aria-busy="true"><p class="msg msg--soft">Carregando versões…</p></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="haz haz--base" aria-hidden="true"></div>
+  <div class="wrap foot__in">
+    <img src="assets/icon-192.png" alt="" width="56" height="56">
+    <div>
+      <strong class="foot__t">TIAGO SURFERS</strong>
+      <p>Site oficial de distribuição. Projeto independente feito por fãs de calabresa e trilhos.</p>
+      <p><a href="https://github.com/Kaka202l/Tiago-Surfers-Download/releases">Todas as releases no GitHub</a> · <a href="https://github.com/Kaka202l/Tiago-Surfers-Download">Repositório de distribuição</a></p>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script>
+</body>
+</html>
