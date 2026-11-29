@@ -27,7 +27,7 @@ jobs:
       - name: Montar pasta do site
         run: |
           mkdir _site
-          cp index.html style.css app.js _site/
+          cp index.html style.css app.js fx.js _site/
           cp -r assets _site/assets
           touch _site/.nojekyll
 

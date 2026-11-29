@@ -242,7 +242,9 @@
     setBusy(dlBox, false);
   }
 
-  function renderHistory(list) {
+  const MAX_OLD = 4;   // histórico: a versão atual + no máximo 4 antigas
+  function renderHistory(all) {
+    const list = all.slice(0, 1 + MAX_OLD);
     history.replaceChildren();
     list.forEach((rel, i) => {
       const apk = rel.apks[0];
@@ -265,6 +267,11 @@
       history.appendChild(card);
       revealObserve(card);
     });
+    if (all.length > list.length) {
+      const more = el("p", "msg msg--soft");
+      const l = el("a", "", "Ver todas as versões no GitHub"); l.href = RELEASES_URL; l.rel = "noopener";
+      more.appendChild(l); history.appendChild(more);
+    }
     setBusy(history, false);
   }
 
